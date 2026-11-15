@@ -26,7 +26,7 @@ class Cancion {
         //Devuelve true si el atributo correspondiente es igual a valor. Si campo no es 1-4 devuelve false
         bool coincide(int campo, const string& valor) const;
 
-        void mostrar()const;
+        void mostrar();
 
 
 };

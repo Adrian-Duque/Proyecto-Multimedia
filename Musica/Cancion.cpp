@@ -22,7 +22,6 @@ Cancion:: Cancion(string titulo, string album, string grupo, string genero) {
 }
 
 bool Cancion:: coincide(int campo, const string& valor) const {
-
     switch (campo) {
         case 1:
             return titulo == valor;
@@ -39,9 +38,10 @@ bool Cancion:: coincide(int campo, const string& valor) const {
         default:
             return false;
     }
-
-    void Cancion::mostrar() const {
+}
+    void Cancion::mostrar(){
         std::cout << "Titulo: " << titulo << " | Album: " << album << " | Grupo: " << grupo << " | Genero: " << genero << std::endl;
     }
-}
+
+
 
