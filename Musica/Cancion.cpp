@@ -30,10 +30,10 @@ bool Cancion:: coincide(int campo, const string& valor) const {
             return album == valor;
 
         case 3:
-            return grupo == valor;
+            return genero == valor;
 
         case 4:
-            return genero == valor;
+            return grupo == valor;
 
         default:
             return false;
